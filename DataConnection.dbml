@@ -1,0 +1,409 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="kytjxt" Class="DataConnectionDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=LAPTOP-Q7J76683;Initial Catalog=kytjxt;Persist Security Info=True;User ID=sa" SettingsObjectName="LisInterfaceProgram.Properties.Settings" SettingsPropertyName="yzkytjxtConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.v_GetProjectInformation" Member="v_GetProjectInformation">
+    <Type Name="v_GetProjectInformation">
+      <Column Name="KSBM" Type="System.String" DbType="Char(6) NOT NULL" CanBeNull="false" />
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" CanBeNull="false" />
+      <Column Name="JGLY" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="ZHBH" Type="System.String" DbType="VarChar(12) NOT NULL" CanBeNull="false" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(60)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.VI_TJ_RESULT" Member="VI_TJ_RESULT">
+    <Type Name="VI_TJ_RESULT">
+      <Column Name="TJBH" Type="System.String" DbType="Char(20)" CanBeNull="true" />
+      <Column Name="BRXM" Type="System.String" DbType="VarChar(40) NOT NULL" CanBeNull="false" />
+      <Column Name="XMXH" Type="System.String" DbType="VarChar(64)" CanBeNull="true" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="YWMC" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="XMDW" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="XMJG" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="GDBJ" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CKDZ" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="CKGZ" Type="System.String" DbType="VarChar(1) NOT NULL" CanBeNull="false" />
+      <Column Name="CKZ" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="JYYS" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="BGRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SHYS" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="SHRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_TJJLMXB" Member="TJ_TJJLMXB">
+    <Type Name="TJ_TJJLMXB">
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(12) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ZHBH" Type="System.String" DbType="VarChar(12) NOT NULL" CanBeNull="false" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(60)" CanBeNull="true" />
+      <Column Name="JG" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="XMDW" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="CKFW" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="YCBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="YCTS" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="SFZH" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="KSBM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="JCRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="JCYS" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="ZHSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TMBH" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="TMDY" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JG_ZD" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_XMDM" Member="TJ_XMDM">
+    <Type Name="TJ_XMDM">
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(12) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(60)" CanBeNull="true" />
+      <Column Name="XMDW" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="XB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="DJ" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="SZLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="MRJG" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="CKLB" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="CKSX" Type="System.Decimal" DbType="Decimal(8,3)" CanBeNull="true" />
+      <Column Name="CKXX" Type="System.Decimal" DbType="Decimal(8,3)" CanBeNull="true" />
+      <Column Name="CKZF" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="PGTS" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="PDTS" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="ZXZ" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="ZDZ" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="SFTX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="TXMC" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Column Name="LBBM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="KSBM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="PYJM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="WBJM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="ZDYM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="SFZH" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="FLAG" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="BZ" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="ZHXGR" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="ZHXGRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="LISBH" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="ZYDH" Type="System.String" DbType="VarChar(3)" CanBeNull="true" />
+      <Column Name="TSZY" Type="System.String" DbType="VarChar(200)" CanBeNull="true" />
+      <Column Name="ZYSX" Type="System.Decimal" DbType="Decimal(4,0)" CanBeNull="true" />
+      <Column Name="XSHS" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="BJXH" Type="System.Decimal" DbType="Decimal(8,0)" CanBeNull="true" />
+      <Column Name="ZDXJ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="HISBH" Type="System.String" DbType="Char(100)" CanBeNull="true" />
+      <Column Name="XMLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="CDCDM" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="CDCBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SCJCJG" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFCF" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFKKS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFGB" Type="System.String" DbType="VarChar(4)" CanBeNull="true" />
+      <Column Name="SFSF" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFXJ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFJRXJ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XMJYLY" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XMSM" Type="System.String" DbType="NVarChar(400)" CanBeNull="true" />
+      <Column Name="GLKS" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Column Name="SFZK" Type="System.String" DbType="NVarChar(1)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_TJXJ" Member="TJ_TJXJ">
+    <Type Name="TJ_TJXJ">
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="KSBM" Type="System.String" DbType="Char(6) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ZHBH" Type="System.String" DbType="VarChar(12) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XJ" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="JY" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="JSBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XJYS" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="XJRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="QZJS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="CZY" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="JCSJ" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="JCQKFZSM" Type="System.String" DbType="VarChar(500)" CanBeNull="true" />
+      <Column Name="HBXM" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="TPZT" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XGR" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="XGRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SHYS" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="SHRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="YJRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_TJDJB" Member="TJ_TJDJB">
+    <Type Name="TJ_TJDJB">
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="DABH" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="DJR" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="DJRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="NL" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TJLB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="DWBH" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="DWJLBH" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="GRTJCS" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FZBH" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="FKFS" Type="System.Decimal" DbType="Decimal(8,0)" CanBeNull="true" />
+      <Column Name="FKSJ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="YSJE" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="ZK" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="YHJE" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="SJJE" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="SJHM" Type="System.String" DbType="VarChar(16)" CanBeNull="true" />
+      <Column Name="JSBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JSRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ZS" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="JY" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="JSR" Type="System.String" DbType="VarChar(200)" CanBeNull="true" />
+      <Column Name="DEPART" Type="System.String" DbType="VarChar(200)" CanBeNull="true" />
+      <Column Name="ZJYS" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="ZJRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SUMOVER" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+      <Column Name="GDRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GDYS" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="YYBH" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="SFTC" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="TCBH" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="DYBJ" Type="System.String" DbType="VarChar(1)" CanBeNull="true" />
+      <Column Name="JDZS" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="JDJY" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="SFDC" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="TJRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="YXRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="DWJSJE" Type="System.Decimal" DbType="Decimal(10,2)" CanBeNull="true" />
+      <Column Name="TJLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="PASS" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="FBBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="HIS_SSJE" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="HIS_JSBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="YSKH" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="XRKH" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="XKZT" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JSLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SMS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="MAIL" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="IO_PACS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="IO_LIS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SHYS" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="SHRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="GL" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="GZ" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="DHYS" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="SFFDX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="FBBZ_YB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JOYHARII_FLAG" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="HDC_ISSUE_FLAG" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SHBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="FLAG" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFJG" Type="System.String" DbType="VarChar(4)" CanBeNull="true" />
+      <Column Name="SFQD" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFSF" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFXS" Type="System.String" DbType="VarChar(2)" CanBeNull="true" />
+      <Column Name="SFZZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="HDC_JOYHARII_FLAG" Type="System.Char" DbType="Char(1) NOT NULL" CanBeNull="false" />
+      <Column Name="TJBZ" Type="System.String" DbType="VarChar(1)" CanBeNull="true" />
+      <Column Name="IO_BC" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="ZHDYRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ZHDYR" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="DYCS" Type="System.Decimal" DbType="Decimal(4,0)" CanBeNull="true" />
+      <Column Name="SFJD" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XSSX" Type="System.Decimal" DbType="Decimal(10,0)" CanBeNull="true" />
+      <Column Name="YYBZ" Type="System.Decimal" DbType="Decimal(1,0)" CanBeNull="true" />
+      <Column Name="TJZT" Type="System.Decimal" DbType="Decimal(4,0)" CanBeNull="true" />
+      <Column Name="TJBGFFBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="TJBGFFR" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="TJBGFFRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ZYDHSBZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="ZYDHSR" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="ZYDHSRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TJBGBZ" Type="System.String" DbType="VarChar(1000)" CanBeNull="true" />
+      <Column Name="SFLX" Type="System.String" DbType="VarChar(1)" CanBeNull="true" />
+      <Column Name="TJLX2" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="SZHY" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="CJ" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="JHYS" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="JHGL" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="JCLB" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="TJJL" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="XGZCQ" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="GZQY" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_KSDM" Member="TJ_KSDM">
+    <Type Name="TJ_KSDM">
+      <Column Name="KSBM" Type="System.String" DbType="Char(6) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="KSMC" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="KSLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="KSXX" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="PYJM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="WBJM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="ZDYM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="FLAG" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="BZ" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Column Name="ZHXGR" Type="System.String" DbType="VarChar(10)" CanBeNull="true" />
+      <Column Name="ZHXGRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="FZYS" Type="System.String" DbType="Char(10)" CanBeNull="true" />
+      <Column Name="XJLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="ZDXZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="YJDH" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="XJXX" Type="System.String" DbType="VarChar(200)" CanBeNull="true" />
+      <Column Name="BGBT" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="BGSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="BGWZ" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="SRMS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XJMS" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JGLY" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="CDCDM" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="BGXS" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SFXJ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_XMJG" Member="TJ_XMJG">
+    <Type Name="TJ_XMJG">
+      <Column Name="ID" Type="System.Decimal" DbType="Decimal(10,0) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(12) NOT NULL" CanBeNull="false" />
+      <Column Name="JG" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="MS" Type="System.String" DbType="VarChar(200)" CanBeNull="true" />
+      <Column Name="SFXJ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PYJM" Type="System.String" DbType="VarChar(6)" CanBeNull="true" />
+      <Column Name="JBBM" Type="System.Decimal" DbType="Decimal(10,0)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_SUGGESTION" Member="TJ_SUGGESTION">
+    <Type Name="TJ_SUGGESTION">
+      <Column Name="BH" Type="System.Decimal" DbType="Decimal(10,0) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="MC" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="LBBM" Type="System.String" DbType="Char(6) NOT NULL" CanBeNull="false" />
+      <Column Name="JYNR" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="SFJB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JBBH" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="SFCJB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="BOTLIMIT" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="TOPLIMIT" Type="System.Decimal" DbType="Decimal(8,2)" CanBeNull="true" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="JGLX" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="FWCS" Type="System.Decimal" DbType="Decimal(10,0)" CanBeNull="true" />
+      <Column Name="ZDJB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="DXTZ" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="PYJM" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="YBBH" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="SFSF" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="SFSJ" Type="System.String" DbType="VarChar(4)" CanBeNull="true" />
+      <Column Name="KSBM" Type="System.String" DbType="Char(6)" CanBeNull="true" />
+      <Column Name="KPSM" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="REMARK" Type="System.String" DbType="NChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_JBQK" Member="TJ_JBQK">
+    <Type Name="TJ_JBQK">
+      <Column Name="JLXH" Type="System.Decimal" DbType="Decimal(10,0) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" CanBeNull="false" />
+      <Column Name="JBBM" Type="System.String" DbType="VarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="JBMC" Type="System.String" DbType="VarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="KSBM" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="ZHBH" Type="System.String" DbType="VarChar(12)" CanBeNull="true" />
+      <Column Name="SFJB" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JYNR" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_ZHMX" Member="TJ_ZHMX">
+    <Type Name="TJ_ZHMX">
+      <Column Name="ZHBH" Type="System.String" DbType="VarChar(12) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(12) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.v_GetMedicalInformation" Member="v_GetMedicalInformation">
+    <Type Name="v_GetMedicalInformation">
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.v_GetPacsMedicalInformation" Member="v_GetPacsMedicalInformation">
+    <Type Name="v_GetPacsMedicalInformation">
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.v_GetPacsProjectInformation" Member="v_GetPacsProjectInformation">
+    <Type Name="v_GetPacsProjectInformation">
+      <Column Name="KSBM" Type="System.String" DbType="Char(6) NOT NULL" CanBeNull="false" />
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(16) NOT NULL" CanBeNull="false" />
+      <Column Name="JGLY" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="ZHBH" Type="System.String" DbType="VarChar(12) NOT NULL" CanBeNull="false" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(60)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_PACSJGB" Member="TJ_PACSJGB">
+    <Type Name="TJ_PACSJGB">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="SQDH" Type="System.String" DbType="Char(30) NOT NULL" CanBeNull="false" />
+      <Column Name="TJBH" Type="System.String" DbType="Char(30) NOT NULL" CanBeNull="false" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(500)" CanBeNull="true" />
+      <Column Name="PACSDJH" Type="System.String" DbType="VarChar(30)" CanBeNull="true" />
+      <Column Name="JCSJ" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="JCJL" Type="System.String" DbType="VarChar(MAX)" CanBeNull="true" />
+      <Column Name="ZT" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="JCYS" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="JCRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="TPZT" Type="System.Char" DbType="Char(1)" CanBeNull="true" />
+      <Column Name="TPLJ" Type="System.String" DbType="VarChar(1000)" CanBeNull="true" />
+      <Column Name="JCBW" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="CREATE_DATE" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="SHYS" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="SHRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_PICTRUE" Member="TJ_PICTRUE">
+    <Type Name="TJ_PICTRUE">
+      <Column Name="TPID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TPLB" Type="System.Decimal" DbType="Decimal(4,0)" CanBeNull="true" />
+      <Column Name="TPBT" Type="System.String" DbType="VarChar(100)" CanBeNull="true" />
+      <Column Name="TPSM" Type="System.String" DbType="Text" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="LRYG" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="LRRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="PICTRUE" Type="System.Data.Linq.Binary" DbType="Image" CanBeNull="true" UpdateCheck="Never" />
+      <Column Name="XSSX" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ZHXMBH" Type="System.String" DbType="VarChar(20) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TJ_PACSTP" Member="TJ_PACSTP">
+    <Type Name="TJ_PACSTP">
+      <Column Name="TJBH" Type="System.String" DbType="VarChar(14) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TJCS" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="ZHXMBH" Type="System.String" DbType="Char(6) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="XH" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="PACSTP" Type="System.Data.Linq.Binary" DbType="Image" CanBeNull="true" UpdateCheck="Never" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LIS_JYXM" Member="LIS_JYXM">
+    <Type Name="LIS_JYXM">
+      <Column Name="ID" Type="System.Decimal" DbType="Decimal(10,0) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TJXMBH" Type="System.String" DbType="Char(12)" CanBeNull="true" />
+      <Column Name="YQID" Type="System.Decimal" DbType="Decimal(6,0)" CanBeNull="true" />
+      <Column Name="YQMC" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="XMXH" Type="System.Decimal" DbType="Decimal(6,0)" CanBeNull="true" />
+      <Column Name="XMDM" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="XMDW" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="FYBH" Type="System.String" DbType="VarChar(6)" CanBeNull="true" />
+      <Column Name="FLAG" Type="System.String" DbType="VarChar(1)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.v_tj_jyjgb" Member="v_tj_jyjgb">
+    <Type Name="v_tj_jyjgb">
+      <Column Name="DJLSH" Type="System.String" DbType="VarChar(64)" CanBeNull="true" />
+      <Column Name="SHR" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="SHRQ" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="JG" Type="System.String" DbType="VarChar(255)" CanBeNull="true" />
+      <Column Name="PROMPT" Type="System.String" DbType="VarChar(2)" CanBeNull="true" />
+      <Column Name="DW" Type="System.String" DbType="VarChar(40)" CanBeNull="true" />
+      <Column Name="CKFW" Type="System.String" DbType="VarChar(512)" CanBeNull="true" />
+      <Column Name="XMBH" Type="System.String" DbType="VarChar(32)" CanBeNull="true" />
+      <Column Name="XMMC" Type="System.String" DbType="VarChar(128)" CanBeNull="true" />
+      <Column Name="ywmc" Type="System.String" DbType="VarChar(32)" CanBeNull="true" />
+      <Column Name="zhxm" Type="System.String" DbType="VarChar(128)" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>

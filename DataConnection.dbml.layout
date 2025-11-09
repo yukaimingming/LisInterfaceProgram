@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 12, 9.875" name="DataConnection">
+  <DataContextMoniker Name="/DataConnectionDataContext" />
+  <nestedChildShapes>
+    <classShape Id="981d950d-b041-453a-bb20-f0bf8664edb4" isExpanded="false" absoluteBounds="0.75, 0.75, 2, 0.45000000000000018">
+      <DataClassMoniker Name="/DataConnectionDataContext/v_GetProjectInformation" />
+      <nestedChildShapes>
+        <elementListCompartment Id="83d5a72e-85d3-4896-bc96-19053da93572" absoluteBounds="0.76499999999999968, 1.21, 1.9700000000000002, 1.1620992024739583" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="50af38b7-1295-4ea3-8650-c2dfb6ca96a4" isExpanded="false" absoluteBounds="0.75, 2.75, 2, 0.45">
+      <DataClassMoniker Name="/DataConnectionDataContext/VI_TJ_RESULT" />
+      <nestedChildShapes>
+        <elementListCompartment Id="87fe7db3-81b5-4447-a94b-961e8e6b8170" absoluteBounds="0.76499999999999968, 3.21, 1.9700000000000002, 3.010040283203125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f3dcee13-5557-4d61-86ea-e18d04c1de78" isExpanded="false" absoluteBounds="3.75, 0.75, 2, 0.45000000000000018">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_TJJLMXB" />
+      <nestedChildShapes>
+        <elementListCompartment Id="55897631-2298-4e69-a4b5-9f190d5a46cd" absoluteBounds="3.7649999999999997, 1.21, 1.9700000000000002, 3.564422607421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4473873b-8a56-4cf6-903b-e83a074912b7" isExpanded="false" absoluteBounds="3.75, 2.75, 2, 0.45000000000000018">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_XMDM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="46c28936-0488-4504-b9c9-7ce8dd3699f1" absoluteBounds="3.7649999999999997, 3.21, 1.9700000000000002, 9.4778340657552071" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="334e2825-379b-4169-acbb-27e13b536fde" isExpanded="false" absoluteBounds="0.75, 4.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_TJXJ" />
+      <nestedChildShapes>
+        <elementListCompartment Id="8c46a760-3d91-4761-a698-cb3c6e702311" absoluteBounds="0.76499999999999968, 5.21, 1.9700000000000002, 3.749216715494792" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="3b0e4cf2-7fbc-47c9-8b1b-0617e861ebe5" isExpanded="false" absoluteBounds="3.75, 4.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_TJDJB" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a8242885-3f83-4391-b59f-fb74cc298e79" absoluteBounds="3.7649999999999997, 5.21, 1.9700000000000002, 17.793568929036457" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7e5dc100-5b78-4a00-82f8-74a31ae98a31" isExpanded="false" absoluteBounds="6.75, 0.75, 2, 0.45000000000000018">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_KSDM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="49a14586-2f5c-4ae0-84f0-eb353cfb7619" absoluteBounds="6.765, 1.21, 1.9700000000000002, 5.042775472005208" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="4cb209a3-7967-4282-a27b-2a9e106cde49" isExpanded="false" absoluteBounds="0.75, 6.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_XMJG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fb28881c-9c72-4422-bf83-965b55b0a5e2" absoluteBounds="0.76499999999999968, 7.21, 1.9700000000000002, 1.7164815266927085" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="532361bf-0210-423a-aa2f-27397c61427d" isExpanded="false" absoluteBounds="6.75, 2.75, 2, 0.45000000000000018">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_SUGGESTION" />
+      <nestedChildShapes>
+        <elementListCompartment Id="49e4a7b5-de8a-45e8-a40c-926a7296764c" absoluteBounds="6.765, 3.21, 1.9700000000000002, 4.3035990397135411" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f1920b97-f028-42ff-95ca-505985b67c17" isExpanded="false" absoluteBounds="3.75, 6.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_JBQK" />
+      <nestedChildShapes>
+        <elementListCompartment Id="2edb1c9e-f9f5-40fa-aa0f-61b0ecf2cbb1" absoluteBounds="3.7649999999999997, 7.21, 1.9700000000000002, 1.901275634765625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e155936b-ad45-401a-bbcb-f931fe738f91" isExpanded="false" absoluteBounds="6.75, 4.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_ZHMX" />
+      <nestedChildShapes>
+        <elementListCompartment Id="da5399b2-28d8-4ec1-9c13-16d6ef0b27f6" absoluteBounds="6.765, 5.21, 1.9700000000000002, 0.792510986328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="a488a852-d495-42c9-886b-53ff0181ace2" isExpanded="false" absoluteBounds="6.75, 6.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/v_GetMedicalInformation" />
+      <nestedChildShapes>
+        <elementListCompartment Id="7eba81ed-2176-4b3f-ab07-bcaa303d34fe" absoluteBounds="6.765, 7.21, 1.9700000000000002, 0.42292277018229169" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8d26a91c-4b52-4de6-9f87-b035525f7abb" isExpanded="false" absoluteBounds="0.75, 8.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/v_GetPacsMedicalInformation" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0a38cd62-d73f-41c8-a90c-97fe9cbd6135" absoluteBounds="0.76499999999999968, 9.21, 1.9700000000000002, 0.42292277018229169" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="924e9794-ac77-47a7-9970-6e89cb443e43" isExpanded="false" absoluteBounds="3.75, 8.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/v_GetPacsProjectInformation" />
+      <nestedChildShapes>
+        <elementListCompartment Id="36fe8e60-8513-4907-a663-2d9464d920c5" absoluteBounds="3.7649999999999997, 9.21, 1.9700000000000002, 1.1620992024739583" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="ca98ea85-d79f-437c-9405-3f46cb1322a8" isExpanded="false" absoluteBounds="6.75, 8.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_PACSJGB" />
+      <nestedChildShapes>
+        <elementListCompartment Id="30441023-1f75-476b-9857-8313183bcba6" absoluteBounds="6.765, 9.21, 1.9700000000000002, 3.379628499348958" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="210c8b42-1d64-44c8-bc96-0d681954184e" isExpanded="false" absoluteBounds="9.75, 0.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_PICTRUE" />
+      <nestedChildShapes>
+        <elementListCompartment Id="23a854fd-b7a2-4750-99fd-4466fb476b1f" absoluteBounds="9.765, 1.21, 1.9700000000000002, 2.0860697428385415" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d03ec24b-0da5-4232-8b6d-d7800a434edf" isExpanded="false" absoluteBounds="9.75, 2.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/TJ_PACSTP" />
+      <nestedChildShapes>
+        <elementListCompartment Id="68884ff4-749e-4e1a-a289-1a472f34e35d" absoluteBounds="9.765, 3.21, 1.9700000000000002, 1.1620992024739583" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e0caf6c1-238f-4f17-a182-1312a2fcdcbd" isExpanded="false" absoluteBounds="9.75, 4.75, 2, 0.44999999999999929">
+      <DataClassMoniker Name="/DataConnectionDataContext/LIS_JYXM" />
+      <nestedChildShapes>
+        <elementListCompartment Id="36d66d6d-36a9-4ed3-98b2-9314135bc9a6" absoluteBounds="9.765, 5.21, 1.9700000000000002, 2.0860697428385415" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="7e1c7fb1-6547-4ddd-8f11-47cbf6efbed7" absoluteBounds="9.75, 6.75, 2, 2.8308638509114568">
+      <DataClassMoniker Name="/DataConnectionDataContext/v_tj_jyjgb" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3637b1c9-2be6-46aa-8fc9-e11cdb71e0bd" absoluteBounds="9.765, 7.21, 1.9700000000000002, 2.270863850911458" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>
